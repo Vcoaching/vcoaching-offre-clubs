@@ -43,7 +43,7 @@ Style commun à ajouter à chaque prompt : *photographie éditoriale sportive, l
 
 ## Liens à compléter (`TODO` dans le code)
 
-- Bouton **Essai gratuit** (bloc 01) → actuellement `https://www.vcoaching.com`
+- Bouton **Essai gratuit** (bloc 01) → https://vcoaching.com/fr/essai-gratuit/individual-premium-EUR-Weekly/vcoaching26
 - Calendrier de **réservation** (bloc 06) → renseigner `data-booking="…"` sur `<div id="booking">` avec le lien de l'agenda de réservation Google (mardis 14h–17h, 30 min, Google Meet). Tant qu'il est vide, un aperçu non fonctionnel est affiché.
 - Icônes réseaux sociaux (bloc 04) : Instagram, Facebook, LinkedIn, YouTube — à ajuster selon les comptes actifs.
 

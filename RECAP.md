@@ -33,7 +33,7 @@ Charte : fond noir, rouge #E00815, dégradé #A30C14 → #E20714, pas de Rockwel
 |---|---|---|
 | **Réservation de RDV** | Le calendrier affiché est un **aperçu non fonctionnel** (mardis 14 h–17 h, créneaux de 30 min). En attente du passage de Ionos à Google Workspace, puis création d'un **agenda de réservation Google** (mardi 14:00–17:00, 30 min, Google Meet, agenda vérifié pour les disponibilités, champ « Nom du club »). | Coller le lien de la page de réservation dans `data-booking="…"` sur `<div id="booking">` : le vrai module Google remplace alors l'aperçu automatiquement. |
 | Vidéo VESTIAIRES LIVE | Photo studio en attendant le 1er épisode. | `data-youtube="ID"` sur la carte VESTIAIRES LIVE (vidéo YouTube **non répertoriée**, pas privée). |
-| Lien « Essai gratuit » | Pointe vers https://www.vcoaching.com | Bouton du bandeau 7 jours. |
+| ~~Lien « Essai gratuit »~~ | Fait le 01/12/2026 : https://vcoaching.com/fr/essai-gratuit/individual-premium-EUR-Weekly/vcoaching26 | Bouton du bandeau 7 jours. |
 | Réseaux sociaux | Instagram, Facebook, LinkedIn, YouTube affichés — à ajuster selon les comptes actifs. | Bloc Communication. |
 | Photo de l'en-tête | Photo Unsplash provisoire (`assets/photo-hero.jpg`). | `data-img` du bloc `.ph` de l'en-tête. |
 | Mentions « TTC » | Encore présentes dans le bloc Tarifs, le pied de page et sous le bouton « Prendre RDV » du menu latéral (« À partir de 82,50 € TTC / mois »). | À retirer si souhaité. |
